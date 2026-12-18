@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-18T02:07:55.025661+00:00",
-  "sha256": "efa69e961214e7b12526e4a4c9b6b67ca133d50316f67d784e058eb193492b93",
-  "count": 39301,
+  "syncedAt": "2026-12-18T17:07:50.850938+00:00",
+  "sha256": "067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8",
+  "count": 39335,
   "source": "OFAC SDN + ALT lists (ofac.treas.gov)",
   "columns": {
     "sdn.csv": "SDN_Name (index 1)",
